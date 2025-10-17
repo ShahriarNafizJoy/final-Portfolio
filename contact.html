@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Shahriar Nafiz Joy</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">SNJ</a>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="projects.html" class="nav-link">Projects</a></li>
+        <li><a href="skills.html" class="nav-link">Skills</a></li>
+        <li><a href="contact.html" class="nav-link active">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+        <i class="fas fa-moon"></i>
+      </button>
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Contact Section -->
+  <section class="contact-page">
+    <div class="container">
+      <div class="section-header">
+        <h1 class="section-title">Get In <span class="highlight">Touch</span></h1>
+        <div class="title-underline"></div>
+        <p class="section-description">Feel free to reach out to me for any inquiries or collaborations</p>
+      </div>
+
+      <div class="contact-content">
+        <!-- Contact Info -->
+        <div class="contact-info-section" data-aos="fade-right">
+          <h2>Contact Information</h2>
+          <p>Let's connect and discuss how we can work together. I'm always open to new opportunities and collaborations.</p>
+          
+          <div class="contact-details">
+            <div class="contact-detail-item">
+              <div class="detail-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div class="detail-content">
+                <h3>Email</h3>
+                <a href="mailto:snafizjoy@gmail.com">snafizjoy@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="contact-detail-item">
+              <div class="detail-icon">
+                <i class="fab fa-whatsapp"></i>
+              </div>
+              <div class="detail-content">
+                <h3>WhatsApp</h3>
+                <a href="https://wa.me/8801315477844" target="_blank">+880 1315 477844</a>
+              </div>
+            </div>
+
+            <div class="contact-detail-item">
+              <div class="detail-icon">
+                <i class="fab fa-github"></i>
+              </div>
+              <div class="detail-content">
+                <h3>GitHub</h3>
+                <a href="https://github.com/ShahriarNafizJoy" target="_blank">@ShahriarNafizJoy</a>
+              </div>
+            </div>
+
+            <div class="contact-detail-item">
+              <div class="detail-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div class="detail-content">
+                <h3>Location</h3>
+                <p>Dhaka, Bangladesh</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-links-large">
+            <a href="https://github.com/ShahriarNafizJoy" target="_blank" class="social-link" aria-label="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="https://wa.me/8801315477844" target="_blank" class="social-link" aria-label="WhatsApp">
+              <i class="fab fa-whatsapp"></i>
+            </a>
+            <a href="mailto:snafizjoy@gmail.com" class="social-link" aria-label="Email">
+              <i class="fas fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-section" data-aos="fade-left">
+          <h2>Send Me a Message</h2>
+          <form action="https://formsubmit.co/snafizjoy@gmail.com" method="POST" class="contact-form" id="contactForm">
+            <!-- FormSubmit Configuration -->
+            <input type="hidden" name="_subject" value="New Contact Form Submission from Portfolio">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_next" value="https://yourdomain.com/thank-you.html">
+            
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Enter subject" required>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="6" placeholder="Write your message here..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary submit-btn">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+
+          <div class="form-success" id="formSuccess" style="display: none;">
+            <i class="fas fa-check-circle"></i>
+            <p>Thank you! Your message has been sent successfully.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="quick-contact">
+        <h2>Quick <span class="highlight">Actions</span></h2>
+        <div class="quick-links">
+          <a href="resume.pdf" class="quick-link-card" download data-aos="fade-up">
+            <i class="fas fa-download"></i>
+            <h3>Download Resume</h3>
+            <p>Get my latest CV</p>
+          </a>
+
+          <a href="https://wa.me/8801315477844" target="_blank" class="quick-link-card" data-aos="fade-up" data-aos-delay="100">
+            <i class="fab fa-whatsapp"></i>
+            <h3>WhatsApp Me</h3>
+            <p>Let's chat directly</p>
+          </a>
+
+          <a href="projects.html" class="quick-link-card" data-aos="fade-up" data-aos-delay="200">
+            <i class="fas fa-code"></i>
+            <h3>View Projects</h3>
+            <p>Check out my work</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <p>&copy; 2025 Shahriar Nafiz Joy. All Rights Reserved.</p>
+      <div class="footer-social">
+        <a href="https://github.com/ShahriarNafizJoy" target="_blank" aria-label="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://wa.me/8801315477844" target="_blank" aria-label="WhatsApp">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="mailto:snafizjoy@gmail.com" aria-label="Email">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
